@@ -85,4 +85,4 @@ O container queries está disponível no Chrome, Firefox, Safari e Edge desde 20
 
 ## Artigo relacionado
 
-[Container Queries: condições CSS baseadas no espaço do componente — DevMedia](https://www.devmedia.com.br)
+[Container Queries: condições CSS baseadas no espaço do componente — DevMedia]([https://www.devmedia.com.br](https://www.devmedia.com.br/container-queries-condicoes-css-baseadas-no-espaco-do-componente/44891))
